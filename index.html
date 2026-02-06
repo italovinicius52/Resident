@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident Evil - A Saga do Survival Horror</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-biohazard"></i>
+                <span>RESIDENT EVIL</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">História</a></li>
+                <li><a href="#games">Jogos</a></li>
+                <li><a href="#characters">Personagens</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#umbrella">Umbrella Corp</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="RESIDENT EVIL">RESIDENT EVIL</h1>
+            <p class="hero-subtitle">A Franquia Definitiva de Survival Horror</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">27</span>
+                    <span class="stat-label">Anos de Horror</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">Jogos Lançados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">142M+</span>
+                    <span class="stat-label">Cópias Vendidas</span>
+                </div>
+            </div>
+            <a href="#games" class="cta-button">
+                <i class="fas fa-gamepad"></i> Explorar Jogos
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-book-dead"></i>
+                A História da Franquia
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="intro-text">
+                        <strong>Resident Evil</strong> (conhecido como <em>Biohazard</em> no Japão) é a franquia de survival horror mais icônica e influente da história dos videogames, criada pela <strong>Capcom</strong> em 1996.
+                    </p>
+                    <p>
+                        A série revolucionou o gênero de terror nos jogos, definindo os padrões para atmosfera, tensão e gameplay que perduram até hoje. Com mais de <strong>142 milhões de cópias vendidas</strong>, Resident Evil não é apenas uma franquia de jogos, mas um fenômeno cultural que expandiu para filmes, séries, quadrinhos e merchandising.
+                    </p>
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-virus"></i>
+                            <h3>O T-Virus</h3>
+                            <p>O vírus mutagênico que transformou humanos em zumbis e criaturas horríveis, criado pela Umbrella Corporation.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-building"></i>
+                            <h3>Mansão Spencer</h3>
+                            <p>Tudo começou em 1998 na misteriosa mansão nas montanhas Arklay, onde a equipe S.T.A.R.S. descobriu os experimentos secretos.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-skull-crossbones"></i>
+                            <h3>Survival Horror</h3>
+                            <p>Munição limitada, puzzles complexos e atmosfera opressiva definem a essência do gênero criado por Resident Evil.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-globe"></i>
+                            <h3>Impacto Global</h3>
+                            <p>Uma das maiores franquias de entretenimento, com adaptações cinematográficas e uma base de fãs mundial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="section games-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-gamepad"></i>
+                Jogos Principais
+            </h2>
+            <div class="games-grid">
+                <!-- Game Card 1 -->
+                <div class="game-card" data-game="re1">
+                    <div class="game-image">
+                        <div class="game-badge">1996</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re1')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil</h3>
+                        <p class="game-subtitle">O Clássico Original</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad" title="PlayStation"></i>
+                            <i class="fas fa-desktop" title="PC"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 -->
+                <div class="game-card" data-game="re2">
+                    <div class="game-image">
+                        <div class="game-badge">1998</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re2')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 2</h3>
+                        <p class="game-subtitle">Terror em Raccoon City</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="game-card" data-game="re3">
+                    <div class="game-image">
+                        <div class="game-badge">1999</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re3')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 3: Nemesis</h3>
+                        <p class="game-subtitle">A Fuga de Jill</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 -->
+                <div class="game-card" data-game="re4">
+                    <div class="game-image">
+                        <div class="game-badge">2005</div>
+                        <div class="game-badge game-badge-special">CLÁSSICO</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re4')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 4</h3>
+                        <p class="game-subtitle">Revolucionário</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 5 -->
+                <div class="game-card" data-game="re5">
+                    <div class="game-image">
+                        <div class="game-badge">2009</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re5')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 5</h3>
+                        <p class="game-subtitle">Ação Cooperativa</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 6 -->
+                <div class="game-card" data-game="re6">
+                    <div class="game-image">
+                        <div class="game-badge">2012</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re6')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 6</h3>
+                        <p class="game-subtitle">Múltiplas Campanhas</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 7 -->
+                <div class="game-card" data-game="re7">
+                    <div class="game-image">
+                        <div class="game-badge">2017</div>
+                        <div class="game-badge game-badge-special">RENASCIMENTO</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re7')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 7: Biohazard</h3>
+                        <p class="game-subtitle">Primeira Pessoa</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                            <i class="fas fa-vr-cardboard" title="VR"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 8 -->
+                <div class="game-card" data-game="re8">
+                    <div class="game-image">
+                        <div class="game-badge">2021</div>
+                        <div class="game-badge game-badge-special">NOVO</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re8')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil Village</h3>
+                        <p class="game-subtitle">Horror Gótico</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Remake Cards -->
+                <div class="game-card" data-game="re1remake">
+                    <div class="game-image">
+                        <div class="game-badge">2002</div>
+                        <div class="game-badge game-badge-remake">REMAKE</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re1remake')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil (Remake)</h3>
+                        <p class="game-subtitle">Reimaginado</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="re2remake">
+                    <div class="game-image">
+                        <div class="game-badge">2019</div>
+                        <div class="game-badge game-badge-remake">REMAKE</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re2remake')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 2 (Remake)</h3>
+                        <p class="game-subtitle">Modernizado</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="re3remake">
+                    <div class="game-image">
+                        <div class="game-badge">2020</div>
+                        <div class="game-badge game-badge-remake">REMAKE</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re3remake')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 3 (Remake)</h3>
+                        <p class="game-subtitle">Nemesis Retorna</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="re4remake">
+                    <div class="game-image">
+                        <div class="game-badge">2023</div>
+                        <div class="game-badge game-badge-remake">REMAKE</div>
+                        <div class="game-overlay">
+                            <button class="game-details-btn" onclick="openGameModal('re4remake')">
+                                <i class="fas fa-info-circle"></i> Ver Detalhes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Resident Evil 4 (Remake)</h3>
+                        <p class="game-subtitle">O Clássico Reimaginado</p>
+                        <div class="game-platforms">
+                            <i class="fas fa-gamepad"></i>
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters" class="section characters-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-users"></i>
+                Personagens Icônicos
+            </h2>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-icon">
+                            <i class="fas fa-male"></i>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Chris Redfield</h3>
+                        <p class="character-role">Membro S.T.A.R.S. / BSAA</p>
+                        <p class="character-desc">Veterano da força S.T.A.R.S. e um dos fundadores da BSAA. Protagonista em múltiplos jogos da série.</p>
+                        <div class="character-games">
+                            <span class="game-tag">RE1</span>
+                            <span class="game-tag">RE5</span>
+                            <span class="game-tag">RE6</span>
+                            <span class="game-tag">RE7</span>
+                            <span class="game-tag">RE8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-icon">
+                            <i class="fas fa-female"></i>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Jill Valentine</h3>
+                        <p class="character-role">Membro S.T.A.R.S. / BSAA</p>
+                        <p class="character-desc">Especialista em arrombamento e armas. Uma das sobreviventes originais do incidente da Mansão Spencer.</p>
+                        <div class="character-games">
+                            <span class="game-tag">RE1</span>
+                            <span class="game-tag">RE3</span>
+                            <span class="game-tag">RE5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-icon">
+                            <i class="fas fa-male"></i>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Leon S. Kennedy</h3>
+                        <p class="character-role">Policial / Agente Especial</p>
+                        <p class="character-desc">Ex-policial que sobreviveu ao surto de Raccoon City. Tornou-se agente especial do governo dos EUA.</p>
+                        <div class="character-games">
+                            <span class="game-tag">RE2</span>
+                            <span class="game-tag">RE4</span>
+                            <span class="game-tag">RE6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-icon">
+                            <i class="fas fa-female"></i>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Claire Redfield</h3>
+                        <p class="character-role">Ativista / Sobrevivente</p>
+                        <p class="character-desc">Irmã de Chris Redfield. Sobreviveu ao surto de Raccoon City enquanto procurava por seu irmão.</p>
+                        <div class="character-games">
+                            <span class="game-tag">RE2</span>
+                            <span class="game-tag">RE: Code Veronica</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-icon">
+                            <i class="fas fa-female"></i>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Ada Wong</h3>
+                        <p class="character-role">Espiã Misteriosa</p>
+                        <p class="character-desc">Espiã enigmática com motivações obscuras. Frequentemente cruzando caminhos com Leon Kennedy.</p>
+                        <div class="character-games">
+                            <span class="game-tag">RE2</span>
+                            <span class="game-tag">RE4</span>
+                            <span class="game-tag">RE6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-icon">
+                            <i class="fas fa-male"></i>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Ethan Winters</h3>
+                        <p class="character-role">Protagonista Moderno</p>
+                        <p class="character-desc">Homem comum que enfrenta horrores inimagináveis para salvar sua família.</p>
+                        <div class="character-games">
+                            <span class="game-tag">RE7</span>
+                            <span class="game-tag">RE8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-clock"></i>
+                Timeline da Saga
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">1996</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil</h3>
+                        <p>O jogo que definiu o survival horror. A equipe S.T.A.R.S. descobre os experimentos da Umbrella na Mansão Spencer.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">1998</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 2</h3>
+                        <p>Leon e Claire enfrentam o surto em Raccoon City. O T-Virus se espalha pela cidade inteira.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">1999</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 3: Nemesis</h3>
+                        <p>Jill Valentine tenta escapar de Raccoon City enquanto é perseguida pelo implacável Nemesis.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2002</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil (Remake)</h3>
+                        <p>O clássico reinventado para o GameCube com gráficos revolucionários e novos elementos de terror.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2005</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 4</h3>
+                        <p>Leon em missão na Europa. Revolucionou a série com nova câmera e gameplay. Considerado um dos melhores jogos já feitos.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2009</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 5</h3>
+                        <p>Chris e Sheva na África enfrentando bioterrorismo. Foco em ação cooperativa.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2012</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 6</h3>
+                        <p>Múltiplas campanhas entrelaçadas com Leon, Chris, Jake e Ada em uma conspiração global.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2017</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 7: Biohazard</h3>
+                        <p>Reinvenção da série com perspectiva em primeira pessoa e horror psicológico. Ethan Winters busca sua esposa.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2019</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 2 (Remake)</h3>
+                        <p>Remake moderno aclamado pela crítica, reimaginando o clássico com gráficos de última geração.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 3 (Remake)</h3>
+                        <p>Jill e Nemesis retornam em uma recriação da fuga de Raccoon City.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil Village</h3>
+                        <p>Ethan em uma vila europeia enfrentando Lady Dimitrescu e outros lordes. Mistura survival horror com ação.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2023</div>
+                    <div class="timeline-content">
+                        <h3>Resident Evil 4 (Remake)</h3>
+                        <p>O clássico de 2005 reimaginado com gráficos modernos, gameplay refinado e expandido.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Umbrella Section -->
+    <section id="umbrella" class="section umbrella-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-umbrella"></i>
+                Umbrella Corporation
+            </h2>
+            <div class="umbrella-content">
+                <div class="umbrella-logo">
+                    <div class="umbrella-icon-large">
+                        <i class="fas fa-umbrella"></i>
+                    </div>
+                    <h3>UMBRELLA CORPORATION</h3>
+                    <p class="umbrella-tagline">"Our Business is Life Itself"</p>
+                </div>
+                <div class="umbrella-info">
+                    <div class="umbrella-card">
+                        <h3><i class="fas fa-building"></i> História</h3>
+                        <p>A Umbrella Corporation foi fundada nos anos 1960s por Oswell E. Spencer, Edward Ashford e James Marcus. Externamente, era uma respeitável empresa farmacêutica multinacional. Secretamente, desenvolvia armas biológicas.</p>
+                    </div>
+                    <div class="umbrella-card">
+                        <h3><i class="fas fa-flask"></i> T-Virus</h3>
+                        <p>O Tyrant-Virus (T-Virus) foi o principal agente biológico desenvolvido pela Umbrella. Capaz de reanimar tecido morto e criar criaturas B.O.W. (Bio-Organic Weapons), resultou nos zumbis icônicos da série.</p>
+                    </div>
+                    <div class="umbrella-card">
+                        <h3><i class="fas fa-skull"></i> B.O.W.s</h3>
+                        <p>Bio-Organic Weapons eram criaturas criadas através de experimentação viral. Incluem Hunters, Lickers, Tyrants (como o Mr. X e Nemesis) e muitos outros monstros da série.</p>
+                    </div>
+                    <div class="umbrella-card">
+                        <h3><i class="fas fa-ban"></i> Queda</h3>
+                        <p>Após o incidente de Raccoon City em 1998, a Umbrella foi exposta e eventualmente faliu em 2003. Porém, seu legado de bioterror continua através de organizações sucessoras.</p>
+                    </div>
+                </div>
+                <div class="umbrella-experiments">
+                    <h3>Criaturas Notáveis</h3>
+                    <div class="creatures-grid">
+                        <div class="creature-item">
+                            <i class="fas fa-user-injured"></i>
+                            <span>Zumbis</span>
+                        </div>
+                        <div class="creature-item">
+                            <i class="fas fa-dog"></i>
+                            <span>Cerberus</span>
+                        </div>
+                        <div class="creature-item">
+                            <i class="fas fa-dragon"></i>
+                            <span>Hunters</span>
+                        </div>
+                        <div class="creature-item">
+                            <i class="fas fa-frog"></i>
+                            <span>Lickers</span>
+                        </div>
+                        <div class="creature-item">
+                            <i class="fas fa-robot"></i>
+                            <span>Tyrants</span>
+                        </div>
+                        <div class="creature-item">
+                            <i class="fas fa-spider"></i>
+                            <span>Chimera</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-biohazard"></i>
+                    <h3>RESIDENT EVIL</h3>
+                    <p>Site não oficial de fãs dedicado à franquia Resident Evil.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">História</a></li>
+                        <li><a href="#games">Jogos</a></li>
+                        <li><a href="#characters">Personagens</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Comunidade</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Site de Fãs Resident Evil. Resident Evil é marca registrada da CAPCOM Co., Ltd. Este é um site não oficial criado por fãs.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game Modal -->
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
